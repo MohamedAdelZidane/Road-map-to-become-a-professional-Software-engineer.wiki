@@ -37,11 +37,11 @@ The more you code the better you’ll get, the muscles can’t grow without prac
 * SOLID Principles[SOLID Principles](https://www.youtube.com/playlist?list=PL4CE9F710017EA77A)
 ***
 4. You should learn data structure:
-(1) Arrays, Online Resources: [Arrays,](https://www.coursera.org/learn/data-structures/lecture/OsBSF/arrays) Coursera - [Dynamic Arrays,](https://www.coursera.org/learn/data-structures/lecture/EwbnV/dynamic-arrays) Coursera
-(2) [Linked Lists,](https://www.coursera.org/learn/data-structures/lecture/kHhgK/singly-linked-lists) Coursera
-(3) [Stack,](https://www.coursera.org/learn/data-structures/lecture/UdKzQ/stacks) Coursera
-(4) [Queue,](https://www.coursera.org/learn/data-structures/lecture/EShpq/queue) Coursera
-(5) [Hash Tables,](https://www.lynda.com/Developer-Programming-Foundations-tutorials/Understanding-hash-functions/149042/177126-4.html) Lynda
+* Arrays, Online Resources: [Arrays,](https://www.coursera.org/learn/data-structures/lecture/OsBSF/arrays) Coursera - [Dynamic Arrays,](https://www.coursera.org/learn/data-structures/lecture/EwbnV/dynamic-arrays) Coursera
+* [Linked Lists,](https://www.coursera.org/learn/data-structures/lecture/kHhgK/singly-linked-lists) Coursera
+* [Stack,](https://www.coursera.org/learn/data-structures/lecture/UdKzQ/stacks) Coursera
+* [Queue,](https://www.coursera.org/learn/data-structures/lecture/EShpq/queue) Coursera
+* [Hash Tables,](https://www.lynda.com/Developer-Programming-Foundations-tutorials/Understanding-hash-functions/149042/177126-4.html) Lynda
 ***
 5. Develop a strong knowledge of algorithms, algorithmic complexity, Big-O, and asymptotic analysis, Online Resources:
 * [Introduction To Algorithms,](https://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-006-introduction-to-algorithms-spring-2008/index.htm) MIT
@@ -65,15 +65,15 @@ The more you code the better you’ll get, the muscles can’t grow without prac
 * [Software Debugging,](https://www.udacity.com/course/software-debugging--cs259) Udacity
 ***
 8. Develop your computer architecture knowledge,
-(1) Numeric Representation
-(2)Binary Arithmetic and Bit Operations
-(3)Floating-Point Representation
-(4)Character Representation
-(5)Memory Organization and Access
-(6)Composite Data Types and Memory Objects
-(7)CPU Architecture
-(8)Instruction Set Architecture
-(9)Memory Architecture and Organization
+* Numeric Representation
+* Binary Arithmetic and Bit Operations
+* Floating-Point Representation
+* Character Representation
+* Memory Organization and Access
+* Composite Data Types and Memory Objects
+* CPU Architecture
+* Instruction Set Architecture
+* Memory Architecture and Organization
 
 **Recommendation Book:** Computer systems A programmer’s Perspective
 ***
