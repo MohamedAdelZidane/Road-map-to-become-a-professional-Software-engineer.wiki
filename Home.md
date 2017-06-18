@@ -1,31 +1,23 @@
-### Road-Map to become a professional Software Engineer 
+## Roadmap to become a professional Software Engineer 
 
 ***
+First of all I am starting it off by saying _what is computer programming_? It is the ability to take any idea that you have and to digitize it and bring it into the world whether it is you want to make practical applications, get clients, get a job, work as an independent contractor or you want to make cool games. Either case programming is for you.
 
-**I am first of all start it off by saying _what is computer programming_? It is the ability to take any idea that you have and to digitize it and bring it into the world whether it is you want to make practical applications, get clients, get a job, work as an independent contractor or you want to make cool games. Either case programming is for you.**
-
-_Why should you learn to code?_
+**Why should you learn to code?**
 There are a million reasons to answer this question, but I will talk about **the best ones**,
 
-1. The flexibility of work (you can work from anywhere you want(freelance))(resources: [freelancer], [UpWork]) so, working remotely is a great benefit that you can have so you don’t have to be at a nine to five job. 
+1. The flexibility of work (you can work from anywhere you want(freelance))(resources: [Freelancer](https://www.freelancer.com/?t=b&utm_expid=294858-533.sSCN-RzLRZK-gGrc0_aFaw.1&utm_referrer=https%3A%2F%2Fwww.google.com.eg%2F), [UpWork](https://www.upwork.com/)) so, working remotely is a great benefit that you can have so you don’t have to be at a nine to five job. 
 1. Job security: software development is the number one growth industry in the world so there is no job scarcity happening here.
-
 ***
-
-### What is it?
+**What is it?**
 This is my own perspective plan to be a professional software engineer for a large company, this article is for beginners and intermediate students who have knowledge in computer science and students who don’t have.
 
-### Why use it?
+**Why use it?**
 When I enrolled in the faculty of computer science I didn’t know the difference between Hardware and Software, didn’t know what is a programming language, anything about web development, so I decided to make a change then I become a person who is very passionate about the field of technology.
-
 ***
-
 > First you must don’t feel you aren’t smart enough> 
-
 ***
-
 ### Technical Tips
-
 ***
 1. Focus on basic coding instructions, Online Resources:
 * [Introduction to computer science(CS50),](https://courses.edx.org/courses/course-v1:HarvardX+CS50+X/info) Harvard
