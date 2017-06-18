@@ -1,22 +1,22 @@
-## Roadmap to become a professional Software Engineer 
+# Roadmap to become a professional Software Engineer 
 
-# First of all, I am starting it off by saying **what is computer programming?** 
-# It is the ability to take any idea that you have and to digitize it and bring it into the world whether it is you want to make practical applications, get clients, get a job, work as an independent contractor or you want to make cool games. Either case programming is for you.
+### First of all, I am starting it off by saying **what is computer programming?** 
+### It is the ability to take any idea that you have and to digitize it and bring it into the world whether it is you want to make practical applications, get clients, get a job, work as an independent contractor or you want to make cool games. Either case programming is for you.
 
-# **Why should you learn to code?**
-# There are a million reasons to answer this question, but I will talk about **the best ones**,
+### **Why should you learn to code?**
+### There are a million reasons to answer this question, but I will talk about **the best ones**,
 
-# 1. **The flexibility of work** (you can work from anywhere you want(freelance))(resources: [Freelancer](https://www.freelancer.com/?t=b&utm_expid=294858-533.sSCN-RzLRZK-gGrc0_aFaw.1&utm_referrer=https%3A%2F%2Fwww.google.com.eg%2F), [UpWork](https://www.upwork.com/)) so, working remotely is a great benefit that you can have so you don’t have to be at a nine to five job. 
-# 1. **Job security:** software development is the number one growth industry in the world so there is no job scarcity happening here.
+### 1. **The flexibility of work** (you can work from anywhere you want(freelance))(resources: [Freelancer](https://www.freelancer.com/?t=b&utm_expid=294858-533.sSCN-RzLRZK-gGrc0_aFaw.1&utm_referrer=https%3A%2F%2Fwww.google.com.eg%2F), [UpWork](https://www.upwork.com/)) so, working remotely is a great benefit that you can have so you don’t have to be at a nine to five job. 
+### 2. **Job security:** software development is the number one growth industry in the world so there is no job scarcity happening here.
 ***
 **What is it?**
 This is my own perspective plan to be a professional software engineer for a large company, this article is for beginners and intermediate students who have knowledge in computer science and students who don’t have.
 
 **Why use it?**
 When I enrolled in the faculty of computer science I didn’t know the difference between Hardware and Software, didn’t know what is a programming language, anything about web development, so I decided to make a change then I become a person who is very passionate about the field of technology.
-***
+
 > First you must don’t feel you aren’t smart enough> 
-***
+
 ### Technical Tips
 ***
 1. Focus on basic coding instructions, Online Resources:
@@ -42,7 +42,7 @@ The more you code the better you’ll get, the muscles can’t grow without prac
 (3) [Stack,](https://www.coursera.org/learn/data-structures/lecture/UdKzQ/stacks) Coursera
 (4) [Queue,](https://www.coursera.org/learn/data-structures/lecture/EShpq/queue) Coursera
 (5) [Hash Tables,](https://www.lynda.com/Developer-Programming-Foundations-tutorials/Understanding-hash-functions/149042/177126-4.html) Lynda
-
+***
 5. Develop a strong knowledge of algorithms, algorithmic complexity, Big-O, and asymptotic analysis, Online Resources:
 * [Introduction To Algorithms,](https://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-006-introduction-to-algorithms-spring-2008/index.htm) MIT
 * Asymptotic notation[Asymptotic notation](https://www.youtube.com/watch?v=iOq5kSKqeR4)
@@ -53,17 +53,17 @@ The more you code the better you’ll get, the muscles can’t grow without prac
 * genetic algorithms
 
 **Recommendation Book:** Introduction to Algorithms, 3rd Edition
-
+***
 6. Develop a strong knowledge of operating systems,
 * [Learn about caches](https://www.youtube.com/watch?v=vjYF_fAZI5E&list=PLrRW1w6CGAcXbMtDFj205vALOGmiRc82-&index=24)
 * Process and Threads
 
 **Recommendation Book:** Operating System Concepts, 8th Edition
-
+***
 7. Test your code, Learn how to catch bugs, create tests, and break your software, Online Resources:
 * [Software Testing,](https://www.udacity.com/course/software-testing--cs258) Udacity
 * [Software Debugging,](https://www.udacity.com/course/software-debugging--cs259) Udacity
-
+***
 8. Develop your computer architecture knowledge,
 (1) Numeric Representation
 (2)Binary Arithmetic and Bit Operations
@@ -76,11 +76,11 @@ The more you code the better you’ll get, the muscles can’t grow without prac
 (9)Memory Architecture and Organization
 
 **Recommendation Book:** Computer systems A programmer’s Perspective
-
+***
 9. Learn Networking, Online Resource: [Network Fundamentals,](https://mva.microsoft.com/en-us/training-courses/networking-fundamentals-8249?l=vc8igMKy_304984382) MVA
-
+***
 10. [How the internet works,](https://www.khanacademy.org/computing/computer-science/internet-intro#internet-works-intro) Khan Academy 
-
+***
 11. Then you should develop logical reasoning and knowledge of discrete math and statistics, Online Resources:
 * [Mathematics for computer scientists,](https://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-042j-mathematics-for-computer-science-fall-2010/index.htm) MIT 
 * [10 days of statistics,](https://www.hackerrank.com/domains/tutorials/10-days-of-statistics) HackerRank 
