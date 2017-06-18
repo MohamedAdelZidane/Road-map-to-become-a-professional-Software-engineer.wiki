@@ -1,14 +1,13 @@
 ## Roadmap to become a professional Software Engineer 
 
-***
-First of all, I am starting it off by saying **what is computer programming?** 
-It is the ability to take any idea that you have and to digitize it and bring it into the world whether it is you want to make practical applications, get clients, get a job, work as an independent contractor or you want to make cool games. Either case programming is for you.
+# First of all, I am starting it off by saying **what is computer programming?** 
+# It is the ability to take any idea that you have and to digitize it and bring it into the world whether it is you want to make practical applications, get clients, get a job, work as an independent contractor or you want to make cool games. Either case programming is for you.
 
-**Why should you learn to code?**
-There are a million reasons to answer this question, but I will talk about **the best ones**,
+# **Why should you learn to code?**
+# There are a million reasons to answer this question, but I will talk about **the best ones**,
 
-1. **The flexibility of work** (you can work from anywhere you want(freelance))(resources: [Freelancer](https://www.freelancer.com/?t=b&utm_expid=294858-533.sSCN-RzLRZK-gGrc0_aFaw.1&utm_referrer=https%3A%2F%2Fwww.google.com.eg%2F), [UpWork](https://www.upwork.com/)) so, working remotely is a great benefit that you can have so you don’t have to be at a nine to five job. 
-1. **Job security:** software development is the number one growth industry in the world so there is no job scarcity happening here.
+# 1. **The flexibility of work** (you can work from anywhere you want(freelance))(resources: [Freelancer](https://www.freelancer.com/?t=b&utm_expid=294858-533.sSCN-RzLRZK-gGrc0_aFaw.1&utm_referrer=https%3A%2F%2Fwww.google.com.eg%2F), [UpWork](https://www.upwork.com/)) so, working remotely is a great benefit that you can have so you don’t have to be at a nine to five job. 
+# 1. **Job security:** software development is the number one growth industry in the world so there is no job scarcity happening here.
 ***
 **What is it?**
 This is my own perspective plan to be a professional software engineer for a large company, this article is for beginners and intermediate students who have knowledge in computer science and students who don’t have.
@@ -26,17 +25,17 @@ When I enrolled in the faculty of computer science I didn’t know the differenc
 * [Introduction to computer science using Python,](https://courses.edx.org/courses/course-v1:MITx+6.00.1x+2T2017/info) Edx
 
 The more you code the better you’ll get, the muscles can’t grow without practicing, also publish your projects on any academic forum, and you should develop your portfolio. 
-
+***
 2. Master one programming language (C++, Java, Python, JavaScript, Ruby, etc.), to do this you must write a lot of code and read a lot more. You need to be very comfortable in the language and be knowledgeable.
 * [Read more about choices](http://www.byte-by-byte.com/choose-the-right-language-for-your-coding-interview/) 
 * Online Resources: [30 Days of Code (Java),](https://www.hackerrank.com/domains/tutorials/30-days-of-code) HackerRank
 * Books: 1- Java, How To Program, 9th Edition   2- C++, From Control Structures Through Objects, 8th Edition
-
+***
 3. Object oriented programming:
 * [Software Development Using UML and Java](https://www.youtube.com/playlist?list=PLJ9pm_Rc9HesnkwKlal_buSIHA-jTZMpO)
 * Bob Martin SOLID Principles of Object Oriented and Agile Design[Bob Martin SOLID Principles of Object Oriented and Agile Design](https://www.youtube.com/watch?v=TMuno5RZNeE)
 * SOLID Principles[SOLID Principles](https://www.youtube.com/playlist?list=PL4CE9F710017EA77A)
-
+***
 4. You should learn data structure:
 (1) Arrays, Online Resources: [Arrays,](https://www.coursera.org/learn/data-structures/lecture/OsBSF/arrays) Coursera - [Dynamic Arrays,](https://www.coursera.org/learn/data-structures/lecture/EwbnV/dynamic-arrays) Coursera
 (2) [Linked Lists,](https://www.coursera.org/learn/data-structures/lecture/kHhgK/singly-linked-lists) Coursera
